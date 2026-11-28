@@ -432,7 +432,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:01:42.549Z",
+    "last_updated": "2026-11-28T20:59:06.269Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of resources for the plan9 acme editor",
@@ -444,7 +444,7 @@
       "open_issues": 0,
       "owner": "mkmik",
       "repo": "awesome-acme",
-      "stars": 66,
+      "stars": 67,
       "topics": [
         "acme",
         "acme-editor",
