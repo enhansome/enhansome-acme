@@ -4,7 +4,7 @@ A curated list of resources for the plan9 acme editor.
 
 ## Tools
 
-* <https://github.com/fhs/acme-lsp> ⭐ 232 | 🐛 17 | 🌐 Go | 📅 2026-07-21: Language Server Protocol tools for the acme text editor
+* <https://github.com/fhs/acme-lsp> ⭐ 235 | 🐛 17 | 🌐 Go | 📅 2026-07-21: Language Server Protocol tools for the acme text editor
 * <https://github.com/sminez/acme-corp> ⭐ 43 | 🐛 0 | 🌐 Go | 📅 2022-01-08: Utilities and extension programs for the acme text editor
 * <https://github.com/ChristopherSegale/match-paren> ⭐ 9 | 🐛 0 | 🌐 C | 📅 2019-03-06: matches opening and closing parentheses
 * <https://github.com/mkhl/cmd/tree/master/acme/acmeeval> ⚠️ Archived: eval an acme command from a script
@@ -15,7 +15,7 @@ A curated list of resources for the plan9 acme editor.
 
 ### Go
 
-* <https://github.com/rogpeppe/godef> ⭐ 675 | 🐛 51 | 🌐 Go | 📅 2026-08-24: Print where symbols are defined in Go source code
+* <https://github.com/rogpeppe/godef> ⭐ 676 | 🐛 51 | 🌐 Go | 📅 2026-08-24: Print where symbols are defined in Go source code
 * <https://github.com/davidrjenni/A> ⚠️ Archived: Go tools for acme
 * <https://github.com/mkmik/waigo> ⭐ 5 | 🐛 1 | 🌐 Go | 📅 2025-01-28: Waits until any file belonging to the current project and required by the Go package in the current directory changes.
 
@@ -43,4 +43,4 @@ A curated list of resources for the plan9 acme editor.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-30._

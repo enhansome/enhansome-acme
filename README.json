@@ -19,7 +19,7 @@
             "open_issues": 17,
             "owner": "9fans",
             "repo": "acme-lsp",
-            "stars": 232,
+            "stars": 235,
             "topics": [
               "acme-text-editor",
               "golang",
@@ -187,7 +187,7 @@
                 "open_issues": 51,
                 "owner": "rogpeppe",
                 "repo": "godef",
-                "stars": 675,
+                "stars": 676,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:04:03.733Z"
@@ -432,7 +432,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T11:49:57.518Z",
+    "last_updated": "2026-12-30T04:01:48.975Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of resources for the plan9 acme editor",
@@ -444,7 +444,7 @@
       "open_issues": 0,
       "owner": "mkmik",
       "repo": "awesome-acme",
-      "stars": 67,
+      "stars": 68,
       "topics": [
         "acme",
         "acme-editor",
