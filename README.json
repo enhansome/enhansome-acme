@@ -208,7 +208,7 @@
                 "open_issues": 1,
                 "owner": "davidrjenni",
                 "repo": "A",
-                "stars": 77,
+                "stars": 76,
                 "topics": [
                   "acme",
                   "go",
@@ -413,7 +413,7 @@
                 "open_issues": 0,
                 "owner": "evbogdanov",
                 "repo": "acme",
-                "stars": 309,
+                "stars": 310,
                 "topics": [
                   "acme",
                   "editor",
@@ -432,7 +432,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-30T04:01:48.975Z",
+    "last_updated": "2027-01-01T20:55:52.007Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of resources for the plan9 acme editor",
